@@ -1,0 +1,6 @@
+{
+  "name": "Personal Profile Website",
+  "description": "A clean, editorial personal profile website featuring an introduction, skills and strengths, project highlights, contact details, no-code profile customization, and LinkedIn sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
